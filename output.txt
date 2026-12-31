@@ -1,0 +1,6 @@
+moment determinant identities 218
+kernel pullback coefficients 25
+kernel value 4096/243
+signed half-turn germs 18
+order-five cancellations 6
+OK

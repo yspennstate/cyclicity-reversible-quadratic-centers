@@ -1,0 +1,591 @@
+{
+  "labels": {
+    "def:V": [
+      "8",
+      "12",
+      "section*.62"
+    ],
+    "def:affine": [
+      "1",
+      "2",
+      "section*.7"
+    ],
+    "def:allocation": [
+      "1.2",
+      "3",
+      "section*.17"
+    ],
+    "def:amplitude": [
+      "2",
+      "4",
+      "section*.23"
+    ],
+    "def:averaged": [
+      "7",
+      "11",
+      "section*.53"
+    ],
+    "def:basis": [
+      "2",
+      "4",
+      "section*.20"
+    ],
+    "def:buffer": [
+      "2",
+      "5",
+      "section*.26"
+    ],
+    "def:change": [
+      "6",
+      "9",
+      "section*.47"
+    ],
+    "def:coefficients": [
+      "4",
+      "7",
+      "section*.36"
+    ],
+    "def:cofactor": [
+      "8",
+      "13",
+      "section*.66"
+    ],
+    "def:comparison": [
+      "1",
+      "2",
+      "section*.8"
+    ],
+    "def:complex": [
+      "1",
+      "1",
+      "section*.5"
+    ],
+    "def:constants": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "def:convergence": [
+      "4",
+      "8",
+      "section*.39"
+    ],
+    "def:cutoff": [
+      "1",
+      "1",
+      "section*.4"
+    ],
+    "def:direct": [
+      "3",
+      "6",
+      "section*.34"
+    ],
+    "def:displacement": [
+      "1",
+      "2",
+      "section*.15"
+    ],
+    "def:displayed": [
+      "8",
+      "12",
+      "section*.59"
+    ],
+    "def:epsilon": [
+      "8",
+      "13",
+      "section*.67"
+    ],
+    "def:even": [
+      "6",
+      "9",
+      "section*.48"
+    ],
+    "def:factors": [
+      "3",
+      "6",
+      "section*.29"
+    ],
+    "def:family": [
+      "1",
+      "2",
+      "section*.9"
+    ],
+    "def:field": [
+      "1",
+      "1",
+      "section*.2"
+    ],
+    "def:fixedpoints": [
+      "8",
+      "13",
+      "section*.65"
+    ],
+    "def:graph": [
+      "3",
+      "6",
+      "section*.28"
+    ],
+    "def:graph-equation": [
+      "2",
+      "5",
+      "section*.25"
+    ],
+    "def:half": [
+      "6",
+      "9",
+      "section*.46"
+    ],
+    "def:harmonic": [
+      "1",
+      "2",
+      "section*.12"
+    ],
+    "def:identity": [
+      "1.2",
+      "3",
+      "section*.16"
+    ],
+    "def:increment": [
+      "4",
+      "8",
+      "section*.40"
+    ],
+    "def:indices": [
+      "5.1",
+      "8",
+      "section*.42"
+    ],
+    "def:integral": [
+      "3",
+      "6",
+      "section*.30"
+    ],
+    "def:interval": [
+      "6.1",
+      "10",
+      "section*.49"
+    ],
+    "def:iso-coordinates": [
+      "1",
+      "2",
+      "section*.6"
+    ],
+    "def:jets": [
+      "7",
+      "11",
+      "section*.56"
+    ],
+    "def:kernel": [
+      "4",
+      "7",
+      "section*.35"
+    ],
+    "def:linear": [
+      "2",
+      "3",
+      "section*.18"
+    ],
+    "def:momfunctions": [
+      "3",
+      "6",
+      "section*.32"
+    ],
+    "def:mu": [
+      "4",
+      "7",
+      "section*.37"
+    ],
+    "def:multiplier": [
+      "6",
+      "10",
+      "section*.50"
+    ],
+    "def:nodes": [
+      "5",
+      "8",
+      "section*.44"
+    ],
+    "def:order": [
+      "7",
+      "11",
+      "section*.54"
+    ],
+    "def:parameters": [
+      "1",
+      "2",
+      "section*.10"
+    ],
+    "def:polar": [
+      "1",
+      "2",
+      "section*.11"
+    ],
+    "def:polynomials": [
+      "5",
+      "8",
+      "section*.43"
+    ],
+    "def:positive-jet": [
+      "7",
+      "11",
+      "section*.57"
+    ],
+    "def:prescribed": [
+      "7",
+      "11",
+      "section*.55"
+    ],
+    "def:quadratic": [
+      "2",
+      "4",
+      "section*.21"
+    ],
+    "def:radial": [
+      "2",
+      "5",
+      "section*.24"
+    ],
+    "def:ratio": [
+      "8.1",
+      "12",
+      "section*.60"
+    ],
+    "def:reference": [
+      "1",
+      "2",
+      "section*.13"
+    ],
+    "def:return": [
+      "1",
+      "2",
+      "section*.14"
+    ],
+    "def:rhs": [
+      "2",
+      "5",
+      "section*.27"
+    ],
+    "def:rising": [
+      "5",
+      "8",
+      "section*.41"
+    ],
+    "def:section": [
+      "1",
+      "1",
+      "section*.3"
+    ],
+    "def:sigma0": [
+      "8",
+      "12",
+      "section*.63"
+    ],
+    "def:simplex": [
+      "8",
+      "12",
+      "section*.64"
+    ],
+    "def:spectrum": [
+      "2",
+      "4",
+      "section*.19"
+    ],
+    "def:square": [
+      "4",
+      "7",
+      "section*.38"
+    ],
+    "def:theta": [
+      "8",
+      "12",
+      "section*.61"
+    ],
+    "def:third": [
+      "2",
+      "4",
+      "section*.22"
+    ],
+    "def:time": [
+      "3",
+      "6",
+      "section*.31"
+    ],
+    "def:transverse": [
+      "7",
+      "10",
+      "section*.51"
+    ],
+    "def:variation": [
+      "3.1",
+      "6",
+      "section*.33"
+    ],
+    "def:vector": [
+      "7",
+      "10",
+      "section*.52"
+    ],
+    "def:w": [
+      "9.1",
+      "13",
+      "section*.68"
+    ],
+    "def:wronskian": [
+      "5",
+      "8",
+      "section*.45"
+    ],
+    "def:zero-jet": [
+      "7",
+      "11",
+      "section*.58"
+    ],
+    "eq:complex": [
+      "3",
+      "1",
+      "equation.3"
+    ],
+    "sec:examples": [
+      "9",
+      "13",
+      "section.9"
+    ],
+    "sec:intro": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "sec:moments": [
+      "4",
+      "7",
+      "section.4"
+    ],
+    "sec:normal": [
+      "2",
+      "3",
+      "section.2"
+    ],
+    "sec:proof": [
+      "7",
+      "10",
+      "section.7"
+    ],
+    "sec:range": [
+      "8",
+      "12",
+      "section.8"
+    ],
+    "sec:signed": [
+      "6",
+      "9",
+      "section.6"
+    ],
+    "sec:variation": [
+      "3",
+      "6",
+      "section.3"
+    ],
+    "sec:zeros": [
+      "5",
+      "8",
+      "section.5"
+    ],
+    "thm:range": [
+      "1.4",
+      "3",
+      "theorem.1.4"
+    ]
+  },
+  "pdf": "f4206c658ef8f752a953892d2cdd4e14672b37ebc9188f3d7d928ffea3b05980",
+  "review": {
+    "items": {
+      "70:H_1": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 36
+      },
+      "70:H_d": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 36
+      },
+      "70:K_2": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 40
+      },
+      "70:L^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:R_b^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:X^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 2
+      },
+      "70:Z^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 2
+      },
+      "70:\\bar": {
+        "reason": "Standard set, operator or typographic macro (real line, lattice, indicator, Landau symbol)",
+        "row": 0
+      },
+      "70:\\mu_0": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 41
+      },
+      "70:\\mu_{k+j}": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 41
+      },
+      "70:\\mu_{k_i}": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 41
+      },
+      "70:\\sigma_1": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 68
+      },
+      "70:\\sigma_{d+2}": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 68
+      },
+      "70:\\theta_0": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 65
+      },
+      "70:\\theta_1": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 65
+      },
+      "70:\\theta_{j+1}": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 65
+      },
+      "70:\\zeta^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:c_{d+1}": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 55
+      },
+      "70:e^\\pia": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:h'": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 51
+      },
+      "70:i": {
+        "reason": "A bound variable or second value used locally, introduced in the same sentence",
+        "row": 0
+      },
+      "70:k_1": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 46
+      },
+      "70:k_j": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 46
+      },
+      "70:k_p": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 46
+      },
+      "70:n": {
+        "reason": "A bound variable or second value used locally, introduced in the same sentence",
+        "row": 0
+      },
+      "70:r^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:s_0^{n-m}": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:t_1": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 3
+      },
+      "70:target-row-12@def:parameters": {
+        "reason": "The symbol is the one listed in this row",
+        "row": 12
+      },
+      "70:target-row-26@def:third": {
+        "reason": "The symbol is the one listed in this row",
+        "row": 26
+      },
+      "70:target-row-31@def:rhs": {
+        "reason": "The symbol is the one listed in this row",
+        "row": 31
+      },
+      "70:target-row-36@def:momfunctions": {
+        "reason": "The symbol is the one listed in this row",
+        "row": 36
+      },
+      "70:target-row-40@def:coefficients": {
+        "reason": "The symbol is the one listed in this row",
+        "row": 40
+      },
+      "70:target-row-56@def:vector": {
+        "reason": "The symbol is the one listed in this row",
+        "row": 56
+      },
+      "70:target-row-65@def:theta": {
+        "reason": "The symbol is the one listed in this row",
+        "row": 65
+      },
+      "70:target-row-68@def:simplex": {
+        "reason": "The symbol is the one listed in this row",
+        "row": 68
+      },
+      "70:target-row-69@def:fixedpoints": {
+        "reason": "The symbol is the one listed in this row",
+        "row": 69
+      },
+      "70:target-row-70@def:cofactor": {
+        "reason": "The symbol is the one listed in this row",
+        "row": 70
+      },
+      "70:u_0": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 12
+      },
+      "70:v^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:x^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:x^{2j}": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:x^{2k}": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:x_\\pm": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 69
+      },
+      "70:y_0": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 69
+      },
+      "70:y_d": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 69
+      }
+    },
+    "source": "692032b3a8f98dc313a452583dcd227cb2b88898e0a7a662efa10e271cd0a1e4"
+  },
+  "source": "692032b3a8f98dc313a452583dcd227cb2b88898e0a7a662efa10e271cd0a1e4",
+  "version": "1.0"
+}

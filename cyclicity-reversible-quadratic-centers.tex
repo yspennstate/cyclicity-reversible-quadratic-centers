@@ -1,0 +1,1522 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,mathtools,array,longtable,booktabs,graphicx}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{plain}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\title[Cyclicity and positive moments]{Sharp compact cyclicity for harmonic perturbations of reversible quadratic centers}
+
+\author{Yitzchak Shmalo}
+\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Work done while in research partnership with Axia (BRAG Research Partnership).}
+\date{December 2026}
+\begin{document}
+\begin{abstract}
+We consider a family of reversible quadratic centers and perturb
+their polar equations by a polynomial of degree \(d\) in the
+square of the cosine. On every compact regular section adjacent
+to the center, the maximum number of isolated surrounding
+periodic orbits, counted with multiplicity, is \(d+1\).
+It is \(d\) when the trace at the equilibrium is zero.
+The positive section radii and their multiplicities can be
+prescribed. For \(d=1\) the family represents all nearby
+quadratic vector fields after normalization. The proof uses a
+positive moment expansion of the first variation and an exact
+change of section coordinate that accounts for periodic orbits
+approaching the equilibrium. The bound does not extend to the
+excluded parameter interval: for each of its rational points except one
+we find a degree \(d\) for which \(d+2\) periodic orbits
+bifurcate from the equilibrium.
+\end{abstract}
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+The cyclicity of a period annulus measures the number of
+isolated periodic orbits that may bifurcate from its periodic
+orbits under a specified class of perturbations. The equilibrium
+at the center of the annulus requires additional care when
+periodic orbits approach it at the same time as others approach
+regular periodic orbits.
+
+We consider the following family of quadratic centers.
+
+\phantomsection\label{def:constants}
+For a real number \(b\) put
+\[
+ C=1-\frac b3,\qquad A=1+\frac{2b}{3}=C+b.
+\]
+Throughout the main results we assume
+\begin{equation}\label{eq:range}
+ b\in(-\infty,0]\cup[3,\infty).
+\end{equation}
+
+\phantomsection\label{def:field}
+The reference vector field in Cartesian coordinates \(X,Z\) is
+\begin{equation}\label{eq:cart}
+ \begin{aligned}
+ \dot X&=-Z-AXZ,\\
+ \dot Z&=X+bX^2-CZ^2.
+ \end{aligned}
+\end{equation}
+The dot denotes differentiation in the original time.
+
+\phantomsection\label{def:section}
+Write \(X=r\cos t,\ Z=r\sin t\).
+The section is \(t=\pi/2\), and \(\rho\) denotes its radius.
+\phantomsection\label{def:cutoff}Let \((0,R_b)\) be the maximal interval adjacent to zero
+on which the reference solutions make a complete turn with
+positive angular velocity and return to their initial radius.
+We fix \(0<R<R_b\).
+
+A periodic orbit is counted by its intersection with this
+section. The condition on its radius places no restriction
+on its maximum distance from the origin.
+
+\phantomsection\label{def:complex}In the complex coordinate
+\(\zeta=X+\mathrm{i}Z\) the field \eqref{eq:cart} is, for \(b\ne3/4\)
+and after a real dilation,
+\begin{equation}\label{eq:complex}
+ \dot\zeta=\mathrm{i}\zeta+\kappa\zeta^2+2|\zeta|^2,\qquad
+ \kappa=\frac{2(3+2b)}{3-4b}.
+\end{equation}
+It is therefore the part without \(\bar\zeta^2\) of the reversible
+stratum in the classification of quadratic centers
+\cite{GGI}. The range \eqref{eq:range} corresponds to
+\(\kappa\in[-2,-1)\cup(-1,2]\), and \(\kappa=-1\), the limit
+\(|b|\to\infty\), is Hamiltonian. Gautier, Gavrilov and Iliev
+list the values of the parameters for which the orbits lie on curves of genus one
+or on conics, and conjecture the cyclicity of the open period annulus in
+those cases \cite[Theorem 1, Conjecture 1]{GGI}.
+In the range \eqref{eq:range} their list contains the ellipses at
+\(b=0\) and \(b=3\) and the elliptic curves at
+\(b=-3/8\), \(b=-3/5\) and \(b=-6\), which are treated in
+\cite{YL}, \cite{CLLL} and \cite{JL} respectively.
+
+Several quadratic members of this family are related to earlier
+cyclicity results. \phantomsection\label{def:iso-coordinates}For \(b=0\) the substitution
+\(x=-Z,\ y=X\) gives the isochronous center
+\(\dot x=-y+x^2,\ \dot y=x(1+y)\).
+Chicone and Jacobs \cite{CJ} obtained the quadratic upper bound of two
+for this center and the bifurcation from prescribed periodic orbits;
+see also \cite[Appendix C.1]{HY}.
+For \(b=-3/2\) the first integral has an exponential factor.
+The corresponding two-cycle result of Li and Liu is
+discussed in \cite[following (3)]{LNM}, and Li \cite{Li}
+treated quadratic perturbations of a one-parameter reversible family.
+For \(b=3\) the vector field is a linear center multiplied
+by \(1+3X\). The sharp first-order bound for a single line of
+critical points is discussed in \cite[Section 5]{GLT}.
+
+\phantomsection\label{def:affine}For \(A\ne0\), use coordinates
+\(\xi=1+AX,\ \eta=AZ\) and multiply the field by two.
+The resulting equations are
+\[
+ \begin{aligned}
+ \dot\xi&=-2\xi\eta,\\
+ \dot\eta&=\alpha\eta^2+B\xi^2
+                -2(B-1)\xi+B-2,
+ \end{aligned}
+\]
+\phantomsection\label{def:comparison}where \(\alpha=-2C/A\) and \(B=2b/A=\alpha+2\).
+At \(b=-6\) this gives \((\alpha,B)=(2,4)\), a case of
+\cite[Theorem 1.1]{JL}. At \(b=-3/5\) it gives
+\((\alpha,B)=(-4,-2)\), where Chen, Li, Liu and Llibre proved
+that the cyclicity of the period annulus under quadratic
+perturbations is two \cite[Theorem 2.1]{CLLL}.
+Quadratic centers with non-algebraic
+first integrals are also studied in \cite{Liu,CLSW}, and bounds for
+arbitrary polynomial perturbations of three reversible systems of genus
+one are given in \cite{HCHCL}. For the codimension four centers,
+which are not reversible in general, the cyclicity is three \cite{MZ}.
+Chebyshev families of Abelian integrals of arbitrary finite
+size occur in \cite{CLZ}.
+
+We prove that the sharp bound is \(d+1\) on the whole range
+\eqref{eq:range} and for every degree \(d\) of the harmonic
+perturbation defined below. The calculation is the same for all these
+parameters, whatever the nature of the first integral. It includes
+the equilibrium endpoint and the prescription of exact zeros of the
+nonlinear return on the section, with their multiplicities. We also
+show that a positivity condition on \(b\) is needed, since the bound
+fails for a dense set of parameters in \((0,3)\).
+
+\phantomsection\label{def:family}
+Let \(d\ge1\) be an integer, write \(x=\cos t\), and let\phantomsection\label{def:parameters}
+\[
+ u=(u_0,\ldots,u_d),\qquad
+ \lambda=(\beta,\gamma,a,u)
+\]
+be real parameters. \phantomsection\label{def:polar}Consider
+\begin{equation}\label{eq:polar}
+ \dot r=ar+f(t)r^2,\qquad
+ \dot t=1+g(t)r,
+\end{equation}
+\phantomsection\label{def:harmonic}where
+\begin{equation}\label{eq:harmonic}
+ \begin{aligned}
+ g(t)&=\beta x+\gamma x^3
+       +\sin t\sum_{j=0}^{d}u_jx^{2j},\\
+ f(t)&=-\sin t-\frac13g'(t).
+ \end{aligned}
+\end{equation}
+Here the prime denotes differentiation in \(t\).
+\phantomsection\label{def:reference}The reference parameter is
+\(\lambda_*=(b,0,0,0)\).
+At this parameter \eqref{eq:polar} is \eqref{eq:cart}.
+
+\phantomsection\label{def:return}
+Denote the full radial return from \(t=\pi/2\) by \(P\).
+At a positive fixed point the multiplicity is the order of
+the zero of \(P(\rho)-\rho\).
+\phantomsection\label{def:displacement}We use the normalized displacement
+\begin{equation}\label{eq:T}
+ T(\rho)=\frac{P(\rho)-\rho}{2\rho},
+\end{equation}
+with its analytic extension at zero.
+
+\begin{theorem}\label{thm:main}
+Assume \eqref{eq:range} and fix \(0<R<R_b\).
+For all parameters sufficiently close to \(\lambda_*\),
+the number of isolated surrounding periodic orbits of
+\eqref{eq:polar} with \(0<\rho\le R\), counted with
+multiplicity, is at most \(d+1\).
+
+If \(a=0\), the bound is \(d\).
+Both bounds are sharp. Given distinct positive section radii
+in \((0,R]\) and positive integer multiplicities with sum
+equal to the indicated bound, arbitrarily small perturbations
+realize the specified radii with exactly these multiplicities.
+Simple periodic orbits in this assertion are hyperbolic.
+\end{theorem}
+
+In words, a perturbation with \(d+1\) free coefficients in \(u\) and one
+linear coefficient \(a\) produces at most \(d+1\) periodic orbits
+near the annulus, none of which can be gained by letting some of
+them shrink to the equilibrium.
+Theorem~\ref{thm:allocation} describes how the orbits are shared between
+the equilibrium and the annulus.
+
+\begin{theorem}\label{thm:allocation}
+Under the hypotheses of Theorem~\ref{thm:main}, suppose
+\phantomsection\label{def:identity}\(P-\mathrm{id}\) is not identically zero.
+\phantomsection\label{def:allocation}Its order at zero is \(2m+1\) for a nonnegative integer \(m\).
+If the positive section zeros have multiplicities \(m_i\), then
+\begin{equation}\label{eq:allocation}
+ m+\sum_i m_i\le d+1.
+\end{equation}
+Every allocation with equality in \eqref{eq:allocation}
+is attained by arbitrarily small perturbations, with the
+positive section points prescribed in advance.
+The condition \(m\ge1\) is equivalent to \(a=0\).
+\end{theorem}
+
+\begin{corollary}\label{cor:quadratic}
+Every sufficiently small quadratic perturbation of
+\eqref{eq:cart}, in the normalized coordinates of
+Section~\ref{sec:normal}, has at most two isolated
+surrounding periodic orbits on \(0<\rho\le R\), counted
+with multiplicity. The bound is one when the trace at the
+continued equilibrium is zero.
+
+Two distinct prescribed radii can be realized as hyperbolic
+periodic orbits, or one prescribed radius as a periodic orbit
+of multiplicity two. In the zero-trace family any one
+prescribed positive radius can be realized as a hyperbolic
+periodic orbit.
+\end{corollary}
+
+The next statement concerns the parameters excluded in \eqref{eq:range}.
+For \(0<b<3\) the field \eqref{eq:cart} is still a center, and
+\(R_b\), \(T\) and the family \eqref{eq:polar} are defined in the same way.
+
+\begin{theorem}\label{thm:range}
+Let \(b\in(0,3)\) be rational and \(b\ne3/4\). There is an integer
+\(d\ge1\) for which the bound of Theorem~\ref{thm:main} fails.
+More precisely, for every \(\epsilon_0>0\) and every neighborhood of
+\(\lambda_*\) there is a parameter in that neighborhood for which
+\eqref{eq:polar} has at least \(d+2\) isolated surrounding periodic
+orbits with \(0<\rho<\epsilon_0\).
+One can take \(d\) to be the least positive integer \(k\) such that
+\begin{equation}\label{eq:resonance}
+ \frac{(2k+2)C}{A}\in\{2,3,\ldots,2k+1\}.
+\end{equation}
+\end{theorem}
+
+At \(b=3/10\) the condition \eqref{eq:resonance} holds with \(k=1\), so three limit
+cycles bifurcate from the equilibrium under quadratic perturbations.
+This is the value \(\kappa=4\) in \eqref{eq:complex}, which also appears in
+the normal form of the codimension four centers \cite{GGI}.
+Figure~\ref{fig:signs} shows the signs on which
+Theorems~\ref{thm:main} and~\ref{thm:range} depend.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.86\textwidth]{fig_signs.pdf}
+\caption{Sign of the kernel coefficient \(K_{2k}\) of
+Lemma~\ref{lem:kernel} for \(1\le k\le 12\). Black segments mark negative
+values, white segments positive values, and the shaded strips the range
+\eqref{eq:range}, where every coefficient is positive. Compare the
+two sides of a change of sign. At its abscissa the bound \(d+1\) is lost for
+the smallest \(k\) concerned.}
+\label{fig:signs}
+\end{figure}
+
+The neighborhoods of the parameters may depend on
+\(b,d,R\). There is no assertion about the outer boundary
+of the period annulus.
+
+\section{Normalization and return}\label{sec:normal}
+
+\phantomsection\label{def:linear}
+Write \(J(X,Z)=(-Z,X)\), let \(I_2\) be the identity matrix,
+and put \(e(t)=(\cos t,\sin t)\).
+
+\begin{lemma}\label{lem:normal}
+Every quadratic field sufficiently close to \eqref{eq:cart}
+can be brought to \eqref{eq:polar}--\eqref{eq:harmonic}
+with \(d=1\), by translating its continued equilibrium,
+applying a real linear transformation and rescaling time
+by a positive constant. The transformation can be chosen
+continuously and equal to the identity at the reference field.
+Conversely, the family with \(d=1\) consists of quadratic
+fields in the normalized coordinates.
+\end{lemma}
+
+\begin{proof}
+The derivative at the reference equilibrium is \(J\), so
+the implicit function theorem gives a unique nearby equilibrium.
+\phantomsection\label{def:spectrum}Translate it to the origin and denote the derivative there by
+\(M\). Put
+\[
+ \ell=\frac12\operatorname{tr}M,\qquad
+ \omega=(\det M-\ell^2)^{1/2}.
+\]
+For close fields \(\omega>0\). \phantomsection\label{def:basis}In the basis
+\[
+ e_1,\quad (M-\ell I_2)e_1/\omega,\qquad e_1=(1,0),
+\]
+the linear part is \(\ell I_2+\omega J\) by
+Cayley--Hamilton. Divide the field by \(\omega\).
+The linear part becomes \(aI_2+J\), where \(a=\ell/\omega\).
+
+\phantomsection\label{def:quadratic}Let \(Q\) be the remaining homogeneous quadratic part and put
+\[
+ f=e\cdot Q(e),\qquad g=Je\cdot Q(e).
+\]
+In complex notation,
+\[
+ e^{\mathrm{i}t}(f+\mathrm{i}g)=Q_1(e)+\mathrm{i}Q_2(e).
+\]
+The right side has frequencies \(0,2,-2\). Thus \(f,g\)
+have only first and third harmonics, and the coefficient of
+\(e^{3\mathrm{i}t}\) in \(f+\mathrm{i}g\) vanishes. \phantomsection\label{def:third}For the real third
+harmonics this says \(f_3+g_3'/3=0\).
+
+Consequently \(f+g'/3\) is a first harmonic. At the reference
+field it is \(-\sin t\). \phantomsection\label{def:amplitude}A rotation close to the identity
+makes it \(-m_1\sin t\) for some \(m_1>0\).
+Replacing \(r\) by \(m_1r\) divides both \(f\) and \(g\)
+by \(m_1\). The resulting \(g\) is a linear combination of
+\[
+ \cos t,\quad \cos^3t,\quad
+ \sin t,\quad \sin t\cos^2t.
+\]
+These functions constitute a basis for the first and third
+harmonics.
+
+Conversely, \eqref{eq:harmonic} with \(d=1\) cancels the
+positive third harmonic of \(f+\mathrm{i}g\). Multiplication by
+\(e^{\mathrm{i}t}\) leaves precisely the allowed frequencies
+\(0,2,-2\). Their real and imaginary parts extend, after
+multiplication by \(r^2\), to homogeneous quadratic
+polynomials in \(X,Z\). This gives the converse.
+\end{proof}
+
+For higher \(d\), the nonlinear Cartesian part has the form
+\(r^2(f e+gJe)\). Its derivatives away from the origin
+are bounded in absolute value by a constant times \(r\).
+Extending the nonlinear part by zero at the origin gives a
+\(C^1\) vector field whose derivative there is zero.
+The derivative of the full vector field at the origin is
+\(aI_2+J\).
+
+\begin{lemma}\label{lem:graph}
+Every periodic orbit of \eqref{eq:polar} surrounding the
+origin has positive angular velocity and meets each ray
+exactly once.
+\end{lemma}
+
+\begin{proof}
+A periodic orbit is a simple closed curve.
+Since \(g(t+\pi)=-g(t)\), one ray of each opposite pair
+has \(1+rg(t)>0\) for all \(r>0\).
+The signed intersection number on such a ray is positive,
+so the winding number of the surrounding orbit is one.
+
+Consider any ray having only transverse intersections.
+The crossing signs alternate in increasing radial order,
+since the ray successively leaves and enters the Jordan
+domain. Their sum is one. On the other hand the sign
+of \(1+rg(t)\) can change at most once in increasing \(r\).
+There is therefore just one intersection, with positive sign.
+
+If there were a tangency, the angular velocity there would
+vanish, \(g(t)\ne0\), and the radial velocity would be
+nonzero. Differentiation in the original time would give
+\(\ddot t=g(t)\dot r\ne0\) at the tangency.
+A nearby regular direction on one side of this strict
+extremum would have two nearby intersections.
+Regular directions are dense, by the one-dimensional
+Sard theorem. This contradicts the transverse case.
+\end{proof}
+
+\phantomsection\label{def:radial}
+On regular turns use \(t\) as the independent variable.
+The radial equation is
+\begin{equation}\label{eq:radial}
+ r'=\frac{ar+f(t)r^2}{1+g(t)r}.
+\end{equation}
+At the reference field its right side is
+\(-Cr^2\sin t/(1+br\cos t)\).
+\phantomsection\label{def:graph-equation}On the two semicircles the same equation is obtained in
+\(x=\cos t\), namely
+\begin{equation}\label{eq:rx}
+ r_x=\frac{Cr^2}{1+brx},\qquad r(0)=\rho.
+\end{equation}
+
+The two branches retrace by uniqueness. This also proves
+that the reference equilibrium is a center, since sufficiently
+small solutions complete regular turns by continuous
+dependence.
+
+For \(a=u=0\) with \(\beta,\gamma\) varying, \(g\) is a
+function of \(x\) and \(f\) is \(\sin t\) times a function
+of \(x\). Again the same equation in \(x\) occurs on both
+semicircles. Each half-turn from the chosen section
+retraces its path in \(x\), and the return is the identity
+where the turns are regular.
+
+\phantomsection\label{def:buffer}Fix \(R<R_1<R_b\). The reference segments with initial
+radii in \([0,R_1]\) form a compact family on which the
+denominator of \eqref{eq:radial} is strictly positive.
+The signed extension near negative radii is obtained by
+the symmetry
+\[
+ F(t+\pi,-r)=-F(t,r),
+\]
+\phantomsection\label{def:rhs}where \(F\) is the right side of \eqref{eq:radial}.
+Reference half-turns therefore exist also on
+\([-R_1,R_1]\).
+
+By compactness and analytic dependence for ordinary
+differential equations, the return and half-turn maps
+are analytic in the initial radius and parameters on a
+common neighborhood of the needed segments for all
+sufficiently close parameters. We may shrink the radius
+interval slightly while keeping \(R\) in its interior.
+Since \(P(0)=0\), the extension in \eqref{eq:T} is analytic.
+In particular,
+\begin{equation}\label{eq:center}
+ T(\rho;\beta,\gamma,0,0)=0.
+\end{equation}
+By Lemma~\ref{lem:graph}, positive isolated fixed points
+on the section correspond exactly to the periodic orbits
+being counted.
+
+\section{The first variation}\label{sec:variation}
+
+\phantomsection\label{def:graph}
+Along the reference graph \(r=r(x;\rho)\), \phantomsection\label{def:factors}put
+\[
+ s=\sqrt{1-x^2},\qquad D=1+brx,\qquad E=1+Arx.
+\]
+\phantomsection\label{def:integral}Define
+\begin{equation}\label{eq:first}
+ I(r,t)=
+ \begin{cases}
+ r(1+Ar\cos t)^{-C/A},& A\ne0,\\
+ r\exp(-Cr\cos t),& A=0.
+ \end{cases}
+\end{equation}
+We have \(D>0\) on every regular reference graph.
+\phantomsection\label{def:time}For \(A\ne0\), the identity
+\[
+ \frac{d}{d\tau}(1+AX)=-AZ(1+AX)
+\]
+in original time \(\tau\) shows that \(E>0\) there.
+For \(A=0\), \(E=1\).
+
+Equation \eqref{eq:rx} or direct differentiation shows that
+\(I\) is a first integral of the reference field and
+\[
+ I(\rho,\pi/2)=\rho,\qquad
+ \partial_r\log I=\frac{D}{rE}.
+\]
+
+\phantomsection\label{def:momfunctions}
+For \(0<\rho<R_b\) and \(j\ge0\) set
+\begin{equation}\label{eq:H}
+ H_j(\rho^2)=\int_{-1}^1
+       \frac{r(x;\rho)^2s x^{2j}}{DE}\,dx.
+\end{equation}
+We shall see that these functions are analytic in
+\(\rho^2\) at zero.
+
+\begin{lemma}\label{lem:variation}
+\phantomsection\label{def:variation}The derivative of \(T\) at the reference field in the
+direction \((a,u)\), with \(\beta,\gamma\) fixed, is
+\begin{equation}\label{eq:variation}
+ \delta T=\pi a+(u_0+Ab\,a)H_0+
+                       \sum_{j=1}^{d}u_jH_j.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\phantomsection\label{def:direct}Write \(G(t)=\sin t\sum_{j=0}^d u_jx^{2j}\).
+The direct variations of \(g,f\) are \(G,-G'/3\).
+
+Differentiate the total angle derivative of \(\log I\)
+along a perturbed solution. Its unperturbed total derivative
+vanishes identically as a function of \(t,r\), so the
+variation of the solution contributes zero to this
+derivative at the reference parameter. The direct variation
+of \eqref{eq:radial}, multiplied by \(D/(rE)\), gives
+\[
+ \delta\left(\frac{d}{dt}\log I\right)
+ =\frac aE-\frac{rG'}{3E}
+       +\frac{Cr^2\sin t\,G}{DE}.
+\]
+On the reference graph,
+\begin{equation}\label{eq:derivative}
+ \left(\frac rE\right)'=\frac{br^2\sin t}{DE}.
+\end{equation}
+Indeed, the left side equals
+\((r'+Ar^2\sin t)/E^2\), and substitution of the
+reference equation gives \eqref{eq:derivative}.
+
+Integrate over a full turn and integrate the \(G'\) term
+by parts. The boundary term vanishes by periodicity.
+Since \(C+b/3=1\), we obtain
+\[
+ \delta\log(P(\rho)/\rho)
+ =\int_{\pi/2}^{5\pi/2}
+ \left(\frac aE+\frac{r^2\sin t\,G}{DE}\right)dt.
+\]
+At the reference parameter the left side is \(2\delta T\).
+Combining the two semicircles gives
+\[
+ \delta T=a\int_{-1}^{1}\frac{dx}{sE}
+                   +\sum_{j=0}^d u_jH_j.
+\]
+
+Finally \(1/E=1-Arx/E\), and \eqref{eq:derivative}
+in the variable \(x\) gives
+\[
+ (r/E)_x=-\frac{br^2}{DE}.
+\]
+Using \(s'=-x/s\) in this variable, integration by parts
+yields
+\[
+ \begin{aligned}
+ \int_{-1}^1\frac{dx}{sE}
+ &=\pi-A\int_{-1}^1s(r/E)_x\,dx\\
+ &=\pi+AbH_0.
+ \end{aligned}
+\]
+The endpoint terms vanish because \(s=0\) there and
+\(r/E\) is bounded. This proves \eqref{eq:variation}.
+\end{proof}
+
+\section{The moment expansion}\label{sec:moments}
+
+\phantomsection\label{def:kernel}
+Put \(z=\rho x,\ q=rx\), and define
+\[
+ \phi(q)=
+ \begin{cases}
+ (1+Aq)^{C/A},&A\ne0,\\
+ \exp(Cq),&A=0.
+ \end{cases}
+\]
+The first integral gives \(r=\rho\phi(q)\), and hence
+\(q=z\phi(q)\). Near zero this defines a unique analytic
+function \(q=q(z)\) with \(q(0)=0\).
+\phantomsection\label{def:coefficients}Put
+\[
+ K(z)=\frac{\phi(q)^2}{(1+bq)(1+Aq)},
+ \qquad K_n=[z^n]K(z).
+\]
+
+\begin{lemma}\label{lem:kernel}
+For every real \(b\) the kernel coefficients satisfy
+\begin{equation}\label{eq:K}
+ K_n=\frac1{n!}\prod_{i=2}^{n+1}
+                    \big((n+2)C-iA\big).
+\end{equation}
+For \(b\) in \eqref{eq:range} one has \(K_{2k}>0\)
+for every \(k\ge0\).
+\end{lemma}
+
+\begin{proof}
+The substitution \(z=q/\phi(q)\) has
+\[
+ \frac{dz}{z}=\frac{1+bq}{1+Aq}\frac{dq}{q}.
+\]
+In the coefficient residue for \(K_n\), this gives
+\[
+ K_n=[q^n]\frac{\phi(q)^{n+2}}{(1+Aq)^2}.
+\]
+The binomial expansion proves \eqref{eq:K} for \(A\ne0\).
+For \(A=0\) the coefficient is
+\(((n+2)C)^n/n!\), the same formula.
+The empty product for \(n=0\) is one.
+
+If \(b\le0\), each factor can be written as
+\((n+2-i)C-ib>0\).
+If \(b\ge3\), then \(C\le0\) and \(A>0\), so each
+factor is negative. The even coefficients are positive
+in either case.
+\end{proof}
+
+\phantomsection\label{def:mu}
+For \(k\ge0\) write
+\[
+ \mu_k=\int_{-1}^1\sqrt{1-x^2}\,x^{2k}\,dx
+      =\frac{\pi}{2}\frac{\binom{2k}{k}}{4^k(k+1)}.
+\]
+The equality follows from \(x^2=v\) and the beta integral.
+Equivalently, \(\mu_0=\pi/2\) and integration by parts
+gives \(\mu_{k+1}/\mu_k=(k+1/2)/(k+2)\).
+
+\phantomsection\label{def:square}
+Write \(\sigma=\rho^2\).
+Since \(r^2/(DE)=\rho^2K(\rho x)\), symmetry in \(x\)
+gives near zero
+\begin{equation}\label{eq:series}
+ H_j(\sigma)=\sum_{k=0}^{\infty}
+                    K_{2k}\mu_{k+j}\sigma^{k+1}.
+\end{equation}
+
+\begin{lemma}\label{lem:convergence}
+Under \eqref{eq:range}, the series \eqref{eq:series}
+converges on \(0\le\sigma<R_b^2\), with all its derivatives
+converging uniformly on compact subintervals.
+\end{lemma}
+
+\begin{proof}
+The integral \eqref{eq:H} is real analytic for positive
+\(\sigma<R_b^2\) by analytic dependence on compact
+regular graphs and the positivity of \(D,E\).
+All the coefficients in \eqref{eq:series} are nonnegative.
+
+\phantomsection\label{def:convergence}Suppose its radius of convergence \(s_0\) were finite
+and strictly less than \(R_b^2\). Write the series as
+\(\sum_n a_n\sigma^n\). For every \(m\ge0\), monotone
+convergence from below, together with analyticity at
+\(s_0\), gives
+\[
+ \frac{H_j^{(m)}(s_0)}{m!}
+ =\sum_{n\ge m}a_n\binom nm s_0^{n-m}.
+\]
+Choose \phantomsection\label{def:increment}\(\epsilon>0\) sufficiently small for the Taylor
+expansion at \(s_0\) to converge at \(s_0+\epsilon\).
+Rearranging its nonnegative terms gives
+\[
+ \begin{aligned}
+ H_j(s_0+\epsilon)
+ &=\sum_{m\ge0}\sum_{n\ge m}
+       a_n\binom nm s_0^{n-m}\epsilon^m\\
+ &=\sum_{n\ge0}a_n(s_0+\epsilon)^n.
+ \end{aligned}
+\]
+This contradicts the radius of convergence.
+The derivative assertion now follows from the usual
+convergence theorem for power series.
+\end{proof}
+
+\section{Positive determinants and zeros}\label{sec:zeros}
+
+\phantomsection\label{def:rising}
+For a real number \(v\) and an integer \(j\ge0\), write
+\((v)_j=\prod_{\ell=0}^{j-1}(v+\ell)\), with
+\((v)_0=1\).
+
+\begin{lemma}\label{lem:minor}
+\phantomsection\label{def:indices}Let \(0\le k_1<\cdots<k_p\) be integers. Then
+\begin{equation}\label{eq:minor}
+ \begin{aligned}
+ &\det[\mu_{k_i+j}]_
+          {1\le i\le p,\ 0\le j<p}\\
+ &\quad=\prod_{i=1}^p
+        \frac{\mu_{k_i}}{(k_i+2)_{p-1}}
+        \prod_{i<j}(k_j-k_i)
+        \prod_{j=0}^{p-1}(3/2)_j>0 .
+ \end{aligned}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The moment recurrence gives
+\[
+ \frac{\mu_{k+j}}{\mu_k}
+       =\frac{(k+1/2)_j}{(k+2)_j}.
+\]
+Take the factor \(\mu_{k_i}/(k_i+2)_{p-1}\) out of
+row \(i\). \phantomsection\label{def:polynomials}The remaining entries are \(p_j(k_i)\), where
+\[
+ p_j(v)=(v+1/2)_j(v+j+2)_{p-1-j}.
+\]
+These polynomials have degree at most \(p-1\).
+Expanding the columns in the monomial basis shows that
+the determinant is a constant times the Vandermonde
+determinant of the row arguments.
+
+\phantomsection\label{def:nodes}To calculate the constant, evaluate at
+\(v_i=-1/2-(i-1)\), \(1\le i\le p\).
+The matrix is lower triangular with diagonal entries
+\[
+ (-1)^{i-1}(i-1)!(3/2)_{p-i}.
+\]
+Its Vandermonde determinant is
+\[
+ (-1)^{p(p-1)/2}\prod_{i=1}^p(i-1)!.
+\]
+The ratio is \(\prod_{j=0}^{p-1}(3/2)_j\), proving
+\eqref{eq:minor}.
+\end{proof}
+
+\phantomsection\label{def:wronskian}
+For an ordered list of differentiable functions write
+\[
+ W(F_1,\ldots,F_p)
+   =\det[F_j^{(i-1)}]_{i,j=1}^p .
+\]
+The derivatives here are in the squared section variable.
+
+\begin{proposition}\label{prop:ect}
+All initial Wronskians of
+\[
+ 1,H_0,\ldots,H_d
+\]
+are strictly positive on \(0\le\sigma<R_b^2\).
+Every nonzero linear combination has at most \(d+1\)
+zeros there, counted with multiplicity, including zero.
+\end{proposition}
+
+\begin{proof}
+For \(1\le p\le d+1\), expansion along the constant column
+reduces the corresponding Wronskian to
+\(W(H_0',\ldots,H_{p-1}')\).
+Truncate \eqref{eq:series} and apply Cauchy--Binet.
+The resulting determinant is a sum over increasing
+indices \(k_1<\cdots<k_p\) with \(k_1\ge0\).
+The summand is
+\[
+ \begin{aligned}
+ &\prod_{i=1}^p (k_i+1)K_{2k_i}\\
+ &\quad{}\times W(\sigma^{k_1},\ldots,\sigma^{k_p})
+        \det[\mu_{k_i+j-1}]_{i,j=1}^p .
+ \end{aligned}
+\]
+The monomial Wronskian is
+\[
+ \prod_{i<j}(k_j-k_i)
+ \,\sigma^{\sum_i k_i-p(p-1)/2},
+\]
+by the determinant of the falling factorial polynomials.
+By Lemmas~\ref{lem:kernel} and~\ref{lem:minor} all summands
+are nonnegative. The choice \(k_i=i-1\) gives a strictly
+positive constant, also at zero.
+
+Lemma~\ref{lem:convergence} permits passage to the limit
+in the differentiated determinants. This proves all
+the claimed Wronskian inequalities.
+
+We recall the zero-count argument. For any list with
+nonvanishing initial Wronskians, the first function has
+no zeros. Divide the list by this first function.
+For a list of length \(p\), the Wronskian is divided by
+the \(p\)-th power of that function, by the product rule.
+The first function is now one. Expanding along its column
+shows that the derivatives of the remaining functions have
+nonvanishing initial Wronskians.
+
+Induct on the length of the list. If a nonconstant
+combination after division has \(n\) zeros counted with
+multiplicity, its derivative has at least \(n-1\) by
+Rolle's theorem with multiplicities. The induction gives
+the bound. A nonzero constant has no zeros.
+Nonvanishing of the full Wronskian excludes identically
+zero combinations with nonzero coefficients.
+The argument applies on closed compact intervals, including
+their endpoints, and hence on the stated interval.
+\end{proof}
+
+\section{The signed half-turn}\label{sec:signed}
+
+The Taylor series of the exact normalized displacement
+in \(\rho\) need not be even. We give a change of variable
+that produces an even analytic function and preserves the
+positive zeros with their multiplicities.
+
+\phantomsection\label{def:half}
+Let \(U\) be the map of \eqref{eq:radial} from
+\(t=\pi/2\) to \(t=3\pi/2\) on signed initial radii, \phantomsection\label{def:change}and put
+\[
+ S=-U,\qquad h(r)=\frac{r-S(r)}2,\qquad k=h^{-1}.
+\]
+At the reference parameters \(U=\mathrm{id}\),
+\(S=-\mathrm{id}\) and \(h=k=\mathrm{id}\).
+The derivative of \(U\) is positive by the scalar
+variational equation. Thus \(h'>0\).
+
+\phantomsection\label{def:even}
+For \(v=h(r)\) define the function \(\mathcal F\) by
+\begin{equation}\label{eq:even}
+ \mathcal F(v^2)=\frac{2v-k(v)+k(-v)}v.
+\end{equation}
+The right side is even and extends analytically at zero.
+All these functions depend on the parameters, which we
+suppress from the notation.
+
+\begin{lemma}\label{lem:signed}
+For \(R<R_b\), after shrinking the parameter neighborhood,
+\phantomsection\label{def:interval}\(\mathcal F\) is analytic on a neighborhood of a fixed
+interval \([0,L^2]\) with \(h(R)<L<R_b\).
+There is a positive analytic function \(M\) such that
+\begin{equation}\label{eq:conjugacy}
+ T(r)=\frac{h(r)}r M(r)\mathcal F(h(r)^2).
+\end{equation}
+At the reference parameters \(M=1\). Moreover,
+\begin{equation}\label{eq:trace}
+ \mathcal F(0)=2\frac{e^{\pi a}-1}{e^{\pi a}+1}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Choose \(R<L<R_1<R_b\) before varying the parameters.
+The signed half-turn exists on a neighborhood of
+\([-R_1,R_1]\), as shown in Section~\ref{sec:normal}.
+At the reference parameters it is the identity.
+By uniform continuity we may arrange that the image of
+\(h\) contains \([-L,L]\), that \(h(R)<L\), and that
+the compositions used below exist on a slightly larger
+interval than the one needed. The inverse is jointly
+analytic by the inverse function theorem.
+The numerator in \eqref{eq:even} is odd, which gives the
+analytic extension in the squared variable at zero.
+
+Antiperiodicity of \(f,g\) gives \(P=S\circ S\).
+Put \(r=k(v)\). Then \(S(r)=k(v)-2v\) and
+\[
+ h(S(r))=\frac{S(r)-P(r)}2.
+\]
+Since \(h(k(-v))=-v\), subtraction gives
+\[
+ P(r)-r=2\big(h(k(-v))-h(S(r))\big).
+\]
+The difference of the two arguments on the right equals
+\[
+ k(-v)-S(r)=v\mathcal F(v^2).
+\]
+\phantomsection\label{def:multiplier}Consequently \eqref{eq:conjugacy} holds with
+\[
+ M(r)=\int_0^1h'\big(S(r)+
+     t_1(k(-v)-S(r))\big)\,dt_1.
+\]
+It is positive and analytic. At the reference parameters
+\(h'=1\).
+
+Finally \(U'(0)=e^{\pi a}\) by the linear term of
+\eqref{eq:radial}. Thus \(h'(0)=(1+e^{\pi a})/2\),
+and evaluation of \eqref{eq:even} gives
+\[
+ \mathcal F(0)=2-2k'(0)
+              =2-\frac4{1+e^{\pi a}},
+\]
+as asserted.
+\end{proof}
+
+In particular, multiplication by the first two factors
+on the right of \eqref{eq:conjugacy} preserves the orders
+of zeros. The change \(r\mapsto h(r)^2\) is locally
+invertible at positive \(r\). At zero it has order two.
+
+\section{Proof of the theorems}\label{sec:proof}
+
+\phantomsection\label{def:transverse}
+Use the following linear coordinates on the transverse
+parameters:
+\[
+ \begin{aligned}
+ c_0&=\pi a,\qquad c_1=u_0+Ab\,a,\\
+ c_{j+1}&=u_j\qquad(1\le j\le d).
+ \end{aligned}
+\]
+\phantomsection\label{def:vector}Write \(c=(c_0,\ldots,c_{d+1})\). This parameter change
+is invertible, including at \(A=0\) and \(b=0\).
+
+\begin{proof}[Proof of the upper bounds]
+When \(c=0\), equation \eqref{eq:center} and
+Lemma~\ref{lem:signed} give
+\(\mathcal F(\sigma;\beta,\gamma,0)=0\) on the compact
+squared section, also with \(\beta,\gamma\) varying nearby.
+At the reference parameter, differentiating
+\eqref{eq:conjugacy} gives
+\(\delta T(r)=\delta\mathcal F(r^2)\).
+The derivatives of the prefactors and the change of
+argument contribute zero because the reference displacement
+is identically zero. By Lemma~\ref{lem:variation}, the
+partial derivatives of \(\mathcal F\) with respect to
+\(c_0,\ldots,c_{d+1}\) there are
+\[
+ 1,H_0,\ldots,H_d.
+\]
+
+For each nearby parameter \phantomsection\label{def:averaged}define
+\[
+ F_j(\sigma;\beta,\gamma,c)
+  =\int_0^1
+   \partial_{c_j}\mathcal F(\sigma;\beta,\gamma,sc)\,ds.
+\]
+Integration along the segment from zero to \(c\) gives
+\begin{equation}\label{eq:factor}
+ \mathcal F(\sigma;\beta,\gamma,c)
+       =\sum_{j=0}^{d+1}c_j F_j(\sigma;\beta,\gamma,c).
+\end{equation}
+The list of \(F_j\) and its derivatives through order
+\(d+1\) converge uniformly on \([0,L^2]\) to the
+reference list and its derivatives as the parameters
+approach the reference point.
+
+By Proposition~\ref{prop:ect}, each initial Wronskian
+of the reference list has a positive minimum on
+\([0,L^2]\). There are finitely many such determinants.
+They remain strictly positive for all sufficiently close
+parameters. The zero-count argument of
+Proposition~\ref{prop:ect} applied to \eqref{eq:factor}
+therefore gives at most \(d+1\) zeros, with multiplicity,
+unless \(c=0\).
+
+If \(c=0\), the return is the identity and there are no
+isolated periodic orbits on the section. \phantomsection\label{def:order}Otherwise let
+\(m\) be the order of \(\mathcal F\) at zero, with \(m=0\)
+if its value is nonzero. Lemma~\ref{lem:signed} gives
+order \(2m+1\) for \(P-\mathrm{id}\).
+The positive zeros have unchanged multiplicities.
+Since \(h(R)<L\), this proves
+\eqref{eq:allocation}. Formula \eqref{eq:trace} gives
+\(m\ge1\) precisely when \(a=0\).
+This proves both upper bounds.
+\end{proof}
+
+\begin{proof}[Proof of attainment]
+\phantomsection\label{def:prescribed}Fix nonnegative \(m\), distinct positive section points
+\(\rho_i\le R\) and positive integer multiplicities \(m_i\)
+such that
+\[
+ m+\sum_i m_i=d+1.
+\]
+Keep \(\beta=b,\ \gamma=0\). \phantomsection\label{def:jets}Take the map from the
+\(d+2\) coordinates of \(c\) to the following \(d+1\)
+real quantities:
+\[
+ \begin{aligned}
+ &\mathcal F^{(j)}(0),&&0\le j<m,\\
+ &T^{(j)}(\rho_i),&&0\le j<m_i.
+ \end{aligned}
+\]
+The derivatives in the first line are in the squared
+variable and those in the second line are in the original
+section radius.
+
+Adjoin one more quantity. If there is a positive prescribed
+point, use \phantomsection\label{def:positive-jet}\(T^{(m_1)}(\rho_1)\). Otherwise use
+\phantomsection\label{def:zero-jet}\(\mathcal F^{(m)}(0)\). This gives a square map with
+zero value at the reference parameter.
+
+A nonzero vector in the kernel of its derivative would
+give, by \eqref{eq:variation} and Lemma~\ref{lem:signed},
+a nonzero combination of \(1,H_0,\ldots,H_d\) with at
+least \(d+2\) zeros counted with multiplicity.
+Indeed at positive points \(r\mapsto r^2\) preserves
+orders, and at zero the first line already uses the
+squared variable. This contradicts
+Proposition~\ref{prop:ect}.
+
+The derivative is invertible. By the inverse function
+theorem one can prescribe zero for the first \(d+1\)
+quantities and any sufficiently small nonzero number
+for the last one. The resulting displacement is not
+identically zero. Its specified orders attain the upper
+bound, so each order is exact.
+
+For unrestricted sharpness take \(m=0\), and for
+zero-trace sharpness take \(m=1\).
+At a simple positive zero,
+\[
+ P'(\rho_i)-1=2\rho_i T'(\rho_i)\ne0 .
+\]
+The scalar return derivative is positive by the variational
+equation. Hence a simple cycle is hyperbolic.
+This proves Theorems~\ref{thm:main} and
+\ref{thm:allocation}.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:quadratic}]
+Apply Lemma~\ref{lem:normal} and Theorem~\ref{thm:main}
+with \(d=1\). Positive constant rescaling of time and
+the coordinate changes preserve periodic orbits and
+return multiplicities. The parameter \(a\) vanishes
+precisely when the trace of the continued equilibrium
+vanishes. The converse part of Lemma~\ref{lem:normal}
+shows that the perturbations used for attainment are
+actual quadratic fields.
+\end{proof}
+
+\section{The excluded interval}\label{sec:range}
+
+Let \(0<b<3\). Then \(0<C<A\). Lemmas~\ref{lem:graph},
+\ref{lem:variation} and~\ref{lem:signed}, formula \eqref{eq:K} and the expansion
+\eqref{eq:series} near \(\sigma=0\) do not use \eqref{eq:range}, and
+hold for these \(b\) as well. \phantomsection\label{def:displayed}The dependence of \(H_j\) and
+\(K_{2k}\) on \(b\) now matters, and we write \(H_j(\sigma;b)\) and
+\(K_{2k}(b)\).
+
+\begin{lemma}\label{lem:resonance}
+Let \(b\in(0,3)\) be rational, \(b\ne3/4\), and let
+\phantomsection\label{def:ratio}\(C/A=p_0/q_0\) in lowest terms. Then \(q_0\ge3\).
+\begin{enumerate}
+\item[(i)] \(K_{2k}(b)=0\) if and only if \eqref{eq:resonance} holds.
+This happens for \(k=q_0-1\), and it does not happen when \(q_0\) divides \(k\).
+\item[(ii)] If \(K_{2k}(b)=0\) with \(k\ge1\), then \(K_{2k}\) changes sign at \(b\).
+\item[(iii)] The functions \(1,H_0(\cdot\,;b),\ldots,H_d(\cdot\,;b)\) are
+linearly independent for every \(d\).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+The map \(b\mapsto C/A=(3-b)/(3+2b)\) is a decreasing bijection from \((0,3)\) onto
+\((0,1)\) which preserves rationality, and \(C/A=1/2\) exactly at \(b=3/4\).
+Hence \(q_0\ge3\).
+
+By \eqref{eq:K} the coefficient \(K_{2k}\) is a positive multiple of
+\begin{equation}\label{eq:evenproduct}
+ \prod_{i=2}^{2k+1}\big((2k+2)C-iA\big),
+\end{equation}
+which gives the first assertion in (i). For \(k=q_0-1\) the quotient in
+\eqref{eq:resonance} is \(2p_0\), and \(2\le2p_0\le2q_0-2\).
+If \(q_0\) divides \(k\), then \(2k+2\) is congruent to \(2\) modulo \(q_0\).
+Since \(q_0\ge3\) and \(p_0,q_0\) are coprime, the quotient is not an integer.
+
+At most one factor of \eqref{eq:evenproduct} vanishes at a given
+\(b\), because \(A>0\). Each factor is an affine function of \(b\) with
+derivative \(-(2k+2)/3-2i/3<0\). This proves (ii).
+
+Suppose that \(\theta_0+\sum_{j=0}^d\theta_{j+1}H_j=0\) and put
+\phantomsection\label{def:theta}\(\vartheta(y)=\sum_{j=0}^d\theta_{j+1}y^j\). The coefficients in
+\eqref{eq:series} give \(\theta_0=0\) and
+\[
+ K_{2k}(b)\int_{-1}^1\sqrt{1-x^2}\,x^{2k}\vartheta(x^2)\,dx=0
+ \qquad(k\ge0).
+\]
+By (i) the integral vanishes for every \(k=q_0n\) with \(n\ge0\). With \(y=x^2\),
+\[
+ \int_0^1 y^{q_0n}\,\vartheta(y)\,y^{-1/2}(1-y)^{1/2}\,dy=0\qquad(n\ge0).
+\]
+Polynomials in \(y^{q_0}\) are dense in the continuous functions on
+\([0,1]\), so \(\vartheta=0\). This proves (iii).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:range}]
+Let \(d\) be the least \(k\ge1\) with \(K_{2k}(b)=0\). It exists by
+Lemma~\ref{lem:resonance}(i). For \(b'\) near \(b\) put
+\phantomsection\label{def:V}
+\[
+ V(\sigma;b')=W\big(1,H_0(\cdot\,;b'),\ldots,H_d(\cdot\,;b')\big)(\sigma).
+\]
+In the Cauchy--Binet expansion in the proof of Proposition~\ref{prop:ect} only the
+indices \(k_i=i-1\) contribute at \(\sigma=0\). Hence
+\begin{equation}\label{eq:V0}
+ V(0;b')=\nu\prod_{k=1}^{d}K_{2k}(b')
+\end{equation}
+with a constant \(\nu>0\) depending only on \(d\). By the choice of \(d\) and
+Lemma~\ref{lem:resonance}(ii), \(V(0;b')\) changes sign at \(b'=b\).
+
+The function \(V(\cdot\,;b)\) is analytic, and it is not identically zero by
+Lemma~\ref{lem:resonance}(iii). We can therefore choose
+\phantomsection\label{def:sigma0}\(\sigma_0>0\) with
+\(V(\sigma_0;b)\ne0\) and \(\sqrt{\sigma_0}\) smaller than \(\epsilon_0\) and
+than the radii on which the maps of Section~\ref{sec:signed} are
+defined. For \(b'\) close to \(b\) the sign of
+\(V(\sigma_0;b')\) is constant. On one side of \(b\) it is opposite to
+the sign of \(V(0;b')\). Fix \(b'\ne b\) on that side, as close to \(b\) as desired.
+The function \(V(\cdot\,;b')\) then takes both signs on \((0,\sigma_0)\).
+
+Write \(G_0=1\) and \(G_{j}=H_{j-1}(\cdot\,;b')\) for \(1\le j\le d+1\).
+\phantomsection\label{def:simplex}On the open simplex
+\[
+ \Sigma=\{0<\sigma_1<\cdots<\sigma_{d+2}<\sigma_0\}
+\]
+consider \(\Delta(\sigma_1,\ldots,\sigma_{d+2})
+=\det[G_{j}(\sigma_i)]_{1\le i\le d+2,\ 0\le j\le d+1}\).
+When all the points tend to one point \(\sigma\), the quotient of
+\(\Delta\) by \(\prod_{i<l}(\sigma_l-\sigma_i)\) tends to
+\(V(\sigma;b')/\prod_{j=0}^{d+1}j!\).
+So \(\Delta\) takes both signs on \(\Sigma\).
+Since \(\Sigma\) is open and connected, two points at which \(\Delta\) has
+opposite signs are joined in \(\Sigma\) by a path of finitely many segments parallel
+to the axes, whose vertices may be moved slightly so that
+\(\Delta\ne0\) there. On one of these segments
+\(\Delta\) has opposite signs at the two ends. Along it one
+point moves in an interval \([x_-,x_+]\) and the other \(d+1\) points
+\phantomsection\label{def:fixedpoints}\(y_0<\cdots<y_d\) are fixed and lie outside \([x_-,x_+]\).
+
+Expanding \(\Delta\) along the row of the moving point gives, up to sign, a function
+\[
+ \Phi(\sigma)=\sum_{j=0}^{d+1}w_jG_j(\sigma),
+ \qquad \Phi(y_0)=\cdots=\Phi(y_d)=0,\qquad
+ \Phi(x_-)\Phi(x_+)<0,
+\]
+where \phantomsection\label{def:cofactor}\(w=(w_0,\ldots,w_{d+1})\) is the vector of cofactors of the
+\((d+1)\times(d+2)\) matrix \([G_j(y_i)]\).
+
+It remains to pass to exact zeros of the return. Take the reference
+parameter \((b',0,0,0)\) in place of \(\lambda_*\) and the coordinates \(c\) of
+Section~\ref{sec:proof}. In \eqref{eq:factor} let \(w(c)\) be the
+vector of cofactors, with the same signs, of the matrix
+\([F_j(y_i;b',0,c)]\). It is analytic in \(c\) near zero and \(w(0)=w\).
+\phantomsection\label{def:epsilon}By the implicit function theorem the equation \(c=\varepsilon w(c)\) has for small
+\(\varepsilon>0\) a solution \(c_\varepsilon\) with
+\(c_\varepsilon/\varepsilon\to w\). By \eqref{eq:factor},
+\[
+ \mathcal F(y_i;b',0,c_\varepsilon)
+ =\varepsilon\sum_{j=0}^{d+1}w_j(c_\varepsilon)F_j(y_i;b',0,c_\varepsilon)=0
+ \qquad(0\le i\le d),
+\]
+and \(\varepsilon^{-1}\mathcal F(x_\pm;b',0,c_\varepsilon)\to\Phi(x_\pm)\).
+For small \(\varepsilon\) there is one more zero between \(x_-\) and
+\(x_+\). Thus \(\mathcal F\) has at least \(d+2\) distinct zeros in \((0,\sigma_0)\).
+They are isolated because \(\mathcal F\) is analytic and not
+identically zero. By Lemma~\ref{lem:signed} they correspond to isolated
+surrounding periodic orbits with \(\rho<\epsilon_0\) when \(\varepsilon\) is small.
+The parameter tends to \((b',0,0,0)\) as \(\varepsilon\to0\), and
+\(b'\) was arbitrarily close to \(b\).
+\end{proof}
+
+\begin{remark}\label{rem:degenerate}
+At \(b=3/4\) one has \(C/A=1/2\), and \eqref{eq:evenproduct} vanishes for every
+\(k\ge1\). Then \(H_j=\mu_j\sigma\) near zero, and the first variation
+\eqref{eq:variation} retains only two of the \(d+2\) parameters.
+The set of \(b\) for which the conclusion of Theorem~\ref{thm:main}
+holds for every \(d\) contains \eqref{eq:range} and contains no rational point of
+\((0,3)\) other than possibly \(3/4\).
+\end{remark}
+
+\begin{remark}\label{rem:bautin}
+The periodic orbits of Theorem~\ref{thm:range} shrink to the equilibrium when the
+parameter tends to \(\lambda_*\). For \(b=3/10\) and \(d=1\) this does not contradict the
+conjectural value two in \cite{GGI}, which concerns compact parts of the open
+annulus.
+\end{remark}
+
+\section{Examples}\label{sec:examples}
+
+\begin{example}\label{ex:iso}
+For \(b=0\) the reference solution is
+\(r=\rho/(1-\rho x)\), and \(R_b=1\).
+\phantomsection\label{def:w}Put \(w=(1-\rho^2)^{1/2}\).
+We have \(K(z)=(1-z)^{-1}\).
+The elementary integral
+\[
+ \int_0^\pi\frac{dt}{1-\rho\cos t}=\frac{\pi}w
+\]
+follows by the half-angle substitution. Using
+\(x=\cos t\) in \eqref{eq:H} and dividing the numerator
+by \(1-\rho x\) gives
+\[
+ H_0=\pi(1-w),\qquad
+ H_1=\frac{\pi(1-w)}{2(1+w)}.
+\]
+For example, the first evaluation follows from
+\[
+ \frac{\rho^2(1-x^2)}{1-\rho x}
+ =1+\rho x-\frac{1-\rho^2}{1-\rho x}.
+\]
+For the second use
+\[
+ \rho^2 H_1=H_0-\rho^2\mu_0,
+\]
+which also follows directly from the integral.
+
+For \(d=1\), the direction
+\((a,u_0,u_1)=(1/8,-1,9/4)\) gives
+\[
+ \frac{(1+w)\delta T}{\pi}=(w-1/2)^2.
+\]
+The double zero is at \(\rho=\sqrt3/2\).
+The direction \((0,-1,3)\) gives
+\[
+ \frac{(1+w)\delta T}{\pi}=(1-w)(1/2-w),
+\]
+with its compulsory zero at the origin in the squared
+coordinate and a simple zero at the same positive radius.
+These are first variations. The attainment argument above
+gives perturbations with the prescribed exact zeros.
+\end{example}
+
+\begin{example}\label{ex:three}
+Take \(b'=29/100\), slightly below \(3/10\), and \(d=1\). Here
+\[
+ K_2=\frac{23}{1125}>0,\qquad K_4=-0.0822\ldots<0 .
+\]
+There is a combination
+\(\theta_0+\theta_1H_0+H_1\) which vanishes at \(\sigma=0.0553\), \(\sigma=0.1105\)
+and \(\sigma=0.1632\), to four decimals, and changes sign at each of them.
+Figure~\ref{fig:three} compares it with the double zero of
+Example~\ref{ex:iso}. For the quadratic field with
+\(c=10^{-9}(\theta_0,\theta_1,1)\) the integrated return map gives values of
+\(10^{9}\,T\) which agree with this combination to eight significant digits at
+four points separating the zeros.
+\end{example}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_zeros.pdf}
+\caption{First variations for \(d=1\) as functions of the squared section
+radius \(\sigma\). Left, \(b=0\), the direction \((1/8,-1,9/4)\) of
+Example~\ref{ex:iso}, with the maximal multiplicity two at \(\sigma=3/4\).
+Right, \(b=29/100\), the combination of Example~\ref{ex:three} multiplied by
+\(10^6\), with three sign changes.}
+\label{fig:three}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.98\textwidth]{fig_orbits.pdf}
+\caption{Reference periodic orbits \(I=\rho\) for \(b=-3\), \(b=0\) and
+\(b=3\) at \(\rho/R_b=0.25,0.5,0.75,0.95\). The dot is the equilibrium and the dashed
+vertical segment is the section. The dotted line at \(b=3\) consists of equilibria.
+The orbits at \(b=0\) are ellipses. At \(b=-3\) they are arcs of the sextic curves \((X^2+Z^2)(1-X)^4=\rho^2\)
+that approach a saddle point on the right.}
+\label{fig:orbits}
+\end{figure}
+
+\begin{example}\label{ex:algebraic}
+For \(b=-3\) we have \(C=2,\ A=-1\).
+The first integral is \(r(1-rx)^2\), and the kernel
+of Section~\ref{sec:moments} satisfies
+\[
+ z=q(1-q)^2,\qquad
+ K(z)=\frac1{(1-q)^5(1-3q)}.
+\]
+The branch at zero is regular for \(z<4/27\) and loses
+regularity at \(z=4/27\), where \(q=1/3\) and the derivative
+of \(q(1-q)^2\), namely \((1-q)(1-3q)\), vanishes.
+Thus \(R_b=4/27\).
+Equation \eqref{eq:K} gives
+\[
+ K_n=\binom{3n+5}{n}.
+\]
+At \(z=9/64\), the regular branch has \(q=1/4\)
+and \(K(z)=4096/243\).
+In particular
+\[
+ W(1,H_0,H_1)(0)
+ =2K_2(\mu_0\mu_2-\mu_1^2)
+ =\frac{55\pi^2}{32}.
+\]
+\end{example}
+
+\begin{example}\label{ex:line}
+At \(b=3\) the field is
+\((1+3X)(-Z,X)\). The regular periodic orbits adjacent
+to the origin are circles of radii \(0<\rho<1/3\).
+There is a line of equilibria at \(X=-1/3\).
+Here
+\[
+ K(z)=(1+3z)^{-2},\qquad
+ K_{2k}=(2k+1)3^{2k}.
+\]
+Every compact radius interval used in the theorem is
+strictly separated from the line of equilibria.
+The argument requires no continuation of the return
+through that line.
+\end{example}
+
+\section{Open problems}\label{sec:open}
+
+\begin{enumerate}
+\item Let \(b\in(0,3)\) be irrational. Then no coefficient \(K_{2k}\) vanishes, but
+their signs vary with \(k\). Is there a degree \(d\) for which the bound
+\(d+1\) fails? The proof of Theorem~\ref{thm:range} needs a change of sign of
+\(V(0;b')\) at \(b'=b\), and there is none at an irrational point.
+\item What is the maximal number of periodic orbits, as a function of \(b\in(0,3)\) and
+\(d\), on compact regular sections adjacent to the center? Theorem~\ref{thm:range}
+gives the lower bound \(d+2\) for one degree only. The upper bound in
+Section~\ref{sec:proof} uses positive Wronskians on the whole section, which are lost there.
+\item At \(b=3/4\) the first variation has rank two for every \(d\). Which order of
+variation decides the cyclicity there? The factorization \eqref{eq:factor} still
+holds, but the reference functions are dependent.
+\item The section in Theorem~\ref{thm:main} is compact. Does the bound
+\(d+1\) persist up to the outer boundary of the annulus, for
+instance for the saddle loop at \(b=-3\)? The return is not analytic there and the
+lower bounds of the Wronskians are used on closed intervals only.
+\item Reversible quadratic centers in general have an additional term
+\(\bar\zeta^2\) in \eqref{eq:complex}. For which of them do the
+corresponding kernels have positive even coefficients? With this term the radial graph
+is no longer a function of \(\rho x\) up to scaling, and \eqref{eq:K} has no direct analogue.
+\end{enumerate}
+
+\section*{Code and data availability}
+{\sloppy The programs \texttt{check.py} and \texttt{check\_range.py}, their recorded output and the program for the
+figures accompany the paper at
+\url{https://github.com/yspennstate/cyclicity-reversible-quadratic-centers}.
+The first tests 218 moment determinant identities, 25 kernel coefficients
+and 18 signed half-turn germs in exact arithmetic. The second tests the vanishing and the
+changes of sign of \(K_{2k}\) for 17 rational parameters and computes Example~\ref{ex:three}.
+Math Brain, a shared memory in which claims and proofs are recorded and looked up, is at
+\url{https://github.com/yspennstate/math-brain-public}, and the Math Brain research atlas is at
+\url{https://yspennstate.github.io/math-brain/}.\par}
+
+\section*{Acknowledgments}
+This paper is part of a research program on which AI agents, OpenAI Codex and Claude (Anthropic), work. They are
+connected to Math Brain~\cite{MathBrainRepo}, a shared, persistent memory in which agents record claims, proofs,
+failed attempts and methods, described in~\cite{MathBrainPaper}, and they work inside the Brain
+framework~\cite{BrainFramework}.
+
+\section*{Funding}
+Y. Shmalo was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation program (grant agreement No.~101041711). The work was also supported by Convex Nexus Capital, by the Israel Science Foundation (grant number 4101/25), and by Axia through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its education credits program (credit 530550103). The use of Claude in this work was supported by Anthropic through its AI for Science program.
+
+\section*{Declaration of competing interest}
+The author holds equity in Convex Nexus Capital and has a management role at Convex Nexus Capital.
+
+\section*{\large Declaration of generative AI use}
+This paper is part of a broader research project on AI proving mathematical problems. Agents running OpenAI Codex with GPT-6.3 Astra at high reasoning effort proposed and proved Theorems~\ref{thm:main} and~\ref{thm:allocation} and Corollary~\ref{cor:quadratic}, wrote the first text and wrote the program \texttt{check.py}. Other Codex agents examined those proofs and the examples. An agent running Claude Opus 5.6 (Anthropic) derived the first variation, the kernel coefficients and the positivity argument again by hand, proposed and proved Theorem~\ref{thm:range}, wrote Section~\ref{sec:range}, the comparison with the literature, the open problems, \texttt{check\_range.py} and the figures. A Claude Sonnet 5.5 (Anthropic) agent edited the rows and the links of the table of notation at the end of the paper. The numerical evidence is limited to the cases computed. No proof assistant was used. The author set the research direction. The author takes full responsibility for the content.
+
+\begin{thebibliography}{99}
+
+\bibitem{CLLL}
+G. Chen, C. Li, C. Liu and J. Llibre,
+\emph{The cyclicity of period annuli of some classes of
+reversible quadratic systems},
+Discrete Contin. Dyn. Syst. \textbf{16} (2006), no.~1,
+157--177.
+\href{https://doi.org/10.3934/dcds.2006.16.157}
+{doi:10.3934/dcds.2006.16.157}.
+
+\bibitem{CJ}
+C. Chicone and M. Jacobs,
+\emph{Bifurcation of limit cycles from quadratic isochrones},
+J. Differential Equations \textbf{91} (1991), 268--326.
+\href{https://doi.org/10.1016/0022-0396(91)90142-V}
+{doi:10.1016/0022-0396(91)90142-V}.
+
+\bibitem{CLSW}
+X. Cen, C. Liu, Y. Sun and J. Wang,
+\emph{Cyclicity of period annulus for a class of quadratic reversible
+systems with a nonrational first integral},
+Proc. Roy. Soc. Edinburgh Sect. A \textbf{153} (2023), 1706--1728.
+\href{https://doi.org/10.1017/prm.2022.70}
+{doi:10.1017/prm.2022.70}.
+
+\bibitem{CLZ}
+X. Cen, C. Liu and Y. Zhao,
+\emph{New family of Abelian integrals satisfying
+Chebyshev property},
+J. Differential Equations \textbf{268} (2020),
+7561--7581.
+\href{https://doi.org/10.1016/j.jde.2019.11.060}
+{doi:10.1016/j.jde.2019.11.060}.
+
+\bibitem{GLT}
+A. Gasull, J. T. L\'azaro and J. Torregrosa,
+\emph{Upper bounds for the number of zeroes for some
+Abelian integrals},
+Nonlinear Anal. \textbf{75} (2012), 5169--5179.
+\href{https://doi.org/10.1016/j.na.2012.04.033}
+{doi:10.1016/j.na.2012.04.033},
+\href{https://arxiv.org/abs/1012.5201}
+{arXiv:1012.5201}.
+
+\bibitem{GGI}
+S. Gautier, L. Gavrilov and I. D. Iliev,
+\emph{Perturbations of quadratic centers of genus one},
+Discrete Contin. Dyn. Syst. \textbf{25} (2009), 511--535.
+\href{https://doi.org/10.3934/dcds.2009.25.511}
+{doi:10.3934/dcds.2009.25.511},
+\href{https://arxiv.org/abs/0705.1609}
+{arXiv:0705.1609}.
+
+\bibitem{HCHCL}
+X. Hong, J. Chang, L. Hong, R. Cheng and W. Lu,
+\emph{New upper bounds on the number of zeros of Abelian integrals for
+three perturbed quadratic reversible systems},
+J. Appl. Anal. Comput. \textbf{17} (2027), 1253--1269.
+\href{https://doi.org/10.11948/20260150}
+{doi:10.11948/20260150}.
+
+\bibitem{HY}
+B. Huang and C. Yap,
+\emph{An algorithmic approach to limit cycles of nonlinear
+differential systems: the averaging method revisited},
+Proceedings of the 2019 International Symposium on Symbolic
+and Algebraic Computation, ACM, 2019, 211--218.
+\href{https://doi.org/10.1145/3326229.3326234}
+{doi:10.1145/3326229.3326234}.
+\href{https://cs.nyu.edu/~exact/doc/issac19-limCycle.pdf}
+{Extended version with Appendix C}.
+
+\bibitem{JL}
+G. Ji and C. Liu,
+\emph{The cyclicity of a class of quadratic reversible
+centers defining elliptic curves},
+Discrete Contin. Dyn. Syst. B \textbf{27} (2022),
+5883--5903.
+\href{https://doi.org/10.3934/dcdsb.2021299}
+{doi:10.3934/dcdsb.2021299}.
+
+\bibitem{Li}
+J. Li,
+\emph{Limit cycles bifurcated from a reversible quadratic center},
+Qual. Theory Dyn. Syst. \textbf{6} (2005), 205--215.
+\href{https://doi.org/10.1007/BF02972673}
+{doi:10.1007/BF02972673}.
+
+\bibitem{Liu}
+C. Liu,
+\emph{Limit cycles bifurcated from some reversible
+quadratic centres with a non-algebraic first integral},
+Nonlinearity \textbf{25} (2012), 1653--1660.
+\href{https://doi.org/10.1088/0951-7715/25/6/1653}
+{doi:10.1088/0951-7715/25/6/1653}.
+
+\bibitem{LNM}
+J. Llibre, A. Nabavi and M. Mousavi,
+\emph{Limit cycles bifurcating from a family of reversible
+quadratic centers via averaging theory},
+Internat. J. Bifur. Chaos Appl. Sci. Engrg.
+\textbf{30} (2020), no.~4, 2050051.
+\href{https://doi.org/10.1142/S0218127420500510}
+{doi:10.1142/S0218127420500510}.
+\href{https://ddd.uab.cat/pub/artpub/2020/228110/intjoubifcha_a2020v30n4p2050051pp.pdf}
+{Author version}.
+
+\bibitem{MZ}
+Q. Meng and Y. Zhao,
+\emph{Cyclicity of period annuli of quadratic codimension four centers},
+preprint, 2026.
+\href{https://arxiv.org/abs/2611.33230}
+{arXiv:2611.33230}.
+
+\bibitem{YL}
+J. Yu and C. Li,
+\emph{Bifurcation of a class of planar non-Hamiltonian integrable
+systems with one center and one homoclinic loop},
+J. Math. Anal. Appl. \textbf{269} (2002), 227--243.
+
+\bibitem{BrainFramework} Y.~Shmalo, \emph{Brain Framework}, 2026. \url{https://github.com/yspennstate/brain-framework-public}.
+\bibitem{MathBrainRepo} Y.~Shmalo, \emph{Math research brain}, 2026. \url{https://github.com/yspennstate/math-brain-public}.
+\bibitem{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: Shared, Auditable Memory for Multi-Agent Mathematical Research}, Zenodo, 2026. \url{https://doi.org/10.5281/zenodo.24156239}.
+\end{thebibliography}
+
+\clearpage
+\section*{Table of notation}\label{sec:notation}
+
+The third column links to the section and the last one to the defining passage.
+
+\begingroup
+\small
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.33}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.24\textwidth}>{\raggedright\arraybackslash}p{0.53\textwidth}cc@{}}
+\toprule
+Symbol & Meaning & Section & Defined\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\(b,C,A\) & Reference parameter and associated constants & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:constants]{p.~\pageref*{def:constants}}}\\
+\(X,Z\) & Cartesian coordinates of the reference field & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:field]{p.~\pageref*{def:field}}}\\
+\(r,t,\rho\) & Polar radius, angle and section radius & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:section]{p.~\pageref*{def:section}}}\\
+\(\pi\) & Circle constant in the section angle and moment formulas & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:section]{p.~\pageref*{def:section}}}\\
+\(R_b,R\) & Endpoint of regular turns and fixed compact cutoff & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:cutoff]{p.~\pageref*{def:cutoff}}}\\
+\(x,y\) & Cartesian coordinates used in the comparison at \(b=0\) & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:iso-coordinates]{p.~\pageref*{def:iso-coordinates}}}\\
+\(\zeta,\mathrm{i}\) & Complex coordinate of the reference field and imaginary unit & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:complex]{p.~\pageref*{def:complex}}}\\
+\(\kappa\) & Coefficient of the square in the complex normal form & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[eq:complex]{p.~\pageref*{eq:complex}}}\\
+\(\xi,\eta\) & Transformed Cartesian coordinates for \(A\ne0\) & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:affine]{p.~\pageref*{def:affine}}}\\
+\(\alpha,B\) & Coefficients of the transformed field & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:comparison]{p.~\pageref*{def:comparison}}}\\
+\(d,x\) & Polynomial degree bound and cosine of the polar angle & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:family]{p.~\pageref*{def:family}}}\\
+\(u,u_j,\lambda\) & Coefficient vector, its entries and the full parameter vector & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:parameters]{p.~\pageref*{def:parameters}}}\\
+\(a\) & Linear radial coefficient & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:polar]{p.~\pageref*{def:polar}}}\\
+\(\beta,\gamma\) & Coefficients of \(x\) and \(x^3\) in the cosine part of \(g\) & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:harmonic]{p.~\pageref*{def:harmonic}}}\\
+\(f,g,g'\) & Radial and angular coefficient functions and the angle derivative of \(g\) & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:harmonic]{p.~\pageref*{def:harmonic}}}\\
+\(\lambda_*\) & Reference parameter vector & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:reference]{p.~\pageref*{def:reference}}}\\
+\(P\) & Full radial return map from the chosen section & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:return]{p.~\pageref*{def:return}}}\\
+\(T\) & Normalized radial displacement & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:displacement]{p.~\pageref*{def:displacement}}}\\
+\(P-\mathrm{id}\) & Difference between the return and the identity map & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:identity]{p.~\pageref*{def:identity}}}\\
+\(m,m_i\) & Integer in the order \(2m+1\) at zero and multiplicities at positive zeros & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:allocation]{p.~\pageref*{def:allocation}}}\\
+\(\epsilon_0\) & Radius below which the additional periodic orbits are found & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[thm:range]{p.~\pageref*{thm:range}}}\\
+\(J,I_2,e\) & Quarter turn, identity matrix and radial unit vector & \mbox{\hyperref[sec:normal]{\ref*{sec:normal}}} & \mbox{\hyperref[def:linear]{p.~\pageref*{def:linear}}}\\
+\(M,\operatorname{tr},\ell,\omega\) & Linearization matrix, trace, half the trace of \(M\) and positive frequency & \mbox{\hyperref[sec:normal]{\ref*{sec:normal}}} & \mbox{\hyperref[def:spectrum]{p.~\pageref*{def:spectrum}}}\\
+\(e_1\) & First Cartesian basis vector & \mbox{\hyperref[sec:normal]{\ref*{sec:normal}}} & \mbox{\hyperref[def:basis]{p.~\pageref*{def:basis}}}\\
+\(Q,Q_1,Q_2\) & Homogeneous quadratic part and its Cartesian components & \mbox{\hyperref[sec:normal]{\ref*{sec:normal}}} & \mbox{\hyperref[def:quadratic]{p.~\pageref*{def:quadratic}}}\\
+\(f_3,g_3\) & Third harmonics of the radial and angular coefficients & \mbox{\hyperref[sec:normal]{\ref*{sec:normal}}} & \mbox{\hyperref[def:third]{p.~\pageref*{def:third}}}\\
+\(m_1\) & Positive first-harmonic amplitude in the normalization & \mbox{\hyperref[sec:normal]{\ref*{sec:normal}}} & \mbox{\hyperref[def:amplitude]{p.~\pageref*{def:amplitude}}}\\
+\(r'\) & Radial derivative with respect to the polar angle & \mbox{\hyperref[sec:normal]{\ref*{sec:normal}}} & \mbox{\hyperref[def:radial]{p.~\pageref*{def:radial}}}\\
+\(r_x\) & Reference radial derivative with respect to \(x\) & \mbox{\hyperref[sec:normal]{\ref*{sec:normal}}} & \mbox{\hyperref[def:graph-equation]{p.~\pageref*{def:graph-equation}}}\\
+\(R_1\) & Auxiliary radius strictly between \(R\) and \(R_b\) & \mbox{\hyperref[sec:normal]{\ref*{sec:normal}}} & \mbox{\hyperref[def:buffer]{p.~\pageref*{def:buffer}}}\\
+\(F(t,r)\) & Right side of the radial differential equation & \mbox{\hyperref[sec:normal]{\ref*{sec:normal}}} & \mbox{\hyperref[def:rhs]{p.~\pageref*{def:rhs}}}\\
+\(r(x;\rho)\) & Reference radial graph with initial radius \(\rho\) & \mbox{\hyperref[sec:variation]{\ref*{sec:variation}}} & \mbox{\hyperref[def:graph]{p.~\pageref*{def:graph}}}\\
+\(s,D,E\) & Semicircle height and the two factors along the reference graph & \mbox{\hyperref[sec:variation]{\ref*{sec:variation}}} & \mbox{\hyperref[def:factors]{p.~\pageref*{def:factors}}}\\
+\(I\) & First integral of the reference field & \mbox{\hyperref[sec:variation]{\ref*{sec:variation}}} & \mbox{\hyperref[def:integral]{p.~\pageref*{def:integral}}}\\
+\(\tau\) & Original time variable & \mbox{\hyperref[sec:variation]{\ref*{sec:variation}}} & \mbox{\hyperref[def:time]{p.~\pageref*{def:time}}}\\
+\(H_j,H_0\) & Moment functions and the member with index zero & \mbox{\hyperref[sec:variation]{\ref*{sec:variation}}} & \mbox{\hyperref[def:momfunctions]{p.~\pageref*{def:momfunctions}}}\\
+\(\delta T\) & First variation of the normalized displacement & \mbox{\hyperref[sec:variation]{\ref*{sec:variation}}} & \mbox{\hyperref[def:variation]{p.~\pageref*{def:variation}}}\\
+\(G,G'\) & Direct variation of \(g\) and its angle derivative & \mbox{\hyperref[sec:variation]{\ref*{sec:variation}}} & \mbox{\hyperref[def:direct]{p.~\pageref*{def:direct}}}\\
+\(z,q,\phi\) & Products \(\rho x\) and \(rx\), and the function used in the inversion & \mbox{\hyperref[sec:moments]{\ref*{sec:moments}}} & \mbox{\hyperref[def:kernel]{p.~\pageref*{def:kernel}}}\\
+\(K,K_n,K_{2k}\) & Kernel, its Taylor coefficients and its even coefficients & \mbox{\hyperref[sec:moments]{\ref*{sec:moments}}} & \mbox{\hyperref[def:coefficients]{p.~\pageref*{def:coefficients}}}\\
+\(\mu_k\) & Even moments of the semicircle weight & \mbox{\hyperref[sec:moments]{\ref*{sec:moments}}} & \mbox{\hyperref[def:mu]{p.~\pageref*{def:mu}}}\\
+\(\sigma\) & Squared section radius & \mbox{\hyperref[sec:moments]{\ref*{sec:moments}}} & \mbox{\hyperref[def:square]{p.~\pageref*{def:square}}}\\
+\(s_0,a_n\) & Assumed radius of convergence and power-series coefficients in the convergence proof & \mbox{\hyperref[sec:moments]{\ref*{sec:moments}}} & \mbox{\hyperref[def:convergence]{p.~\pageref*{def:convergence}}}\\
+\(\epsilon\) & Positive increment in the expansion at \(s_0\) & \mbox{\hyperref[sec:moments]{\ref*{sec:moments}}} & \mbox{\hyperref[def:increment]{p.~\pageref*{def:increment}}}\\
+\((v)_j\) & Rising factorial with \(j\) factors & \mbox{\hyperref[sec:zeros]{\ref*{sec:zeros}}} & \mbox{\hyperref[def:rising]{p.~\pageref*{def:rising}}}\\
+\(p,k_i\) & Size of the moment minor and its increasing row indices & \mbox{\hyperref[sec:zeros]{\ref*{sec:zeros}}} & \mbox{\hyperref[def:indices]{p.~\pageref*{def:indices}}}\\
+\(p_j(v)\) & Polynomial used to evaluate the moment minor & \mbox{\hyperref[sec:zeros]{\ref*{sec:zeros}}} & \mbox{\hyperref[def:polynomials]{p.~\pageref*{def:polynomials}}}\\
+\(v_i\) & Evaluation points used to find the determinant constant & \mbox{\hyperref[sec:zeros]{\ref*{sec:zeros}}} & \mbox{\hyperref[def:nodes]{p.~\pageref*{def:nodes}}}\\
+\(W\) & Wronskian determinant in the squared section variable & \mbox{\hyperref[sec:zeros]{\ref*{sec:zeros}}} & \mbox{\hyperref[def:wronskian]{p.~\pageref*{def:wronskian}}}\\
+\(U\) & Half-turn map on signed initial radii & \mbox{\hyperref[sec:signed]{\ref*{sec:signed}}} & \mbox{\hyperref[def:half]{p.~\pageref*{def:half}}}\\
+\(S,h,k\) & Negative half-turn map, changed section coordinate and its inverse & \mbox{\hyperref[sec:signed]{\ref*{sec:signed}}} & \mbox{\hyperref[def:change]{p.~\pageref*{def:change}}}\\
+\(v,\mathcal F\) & Changed radius and analytic displacement in its square & \mbox{\hyperref[sec:signed]{\ref*{sec:signed}}} & \mbox{\hyperref[def:even]{p.~\pageref*{def:even}}}\\
+\(L\) & Auxiliary cutoff for the changed section coordinate & \mbox{\hyperref[sec:signed]{\ref*{sec:signed}}} & \mbox{\hyperref[def:interval]{p.~\pageref*{def:interval}}}\\
+\(M(r)\) & Positive analytic multiplier in the displacement identity & \mbox{\hyperref[sec:signed]{\ref*{sec:signed}}} & \mbox{\hyperref[def:multiplier]{p.~\pageref*{def:multiplier}}}\\
+\(c_0,c_1,c_{j+1}\) & Individual transverse coordinates defined by the linear parameter change & \mbox{\hyperref[sec:proof]{\ref*{sec:proof}}} & \mbox{\hyperref[def:transverse]{p.~\pageref*{def:transverse}}}\\
+\(c,c_j\) & Transverse parameter vector and its indexed entries & \mbox{\hyperref[sec:proof]{\ref*{sec:proof}}} & \mbox{\hyperref[def:vector]{p.~\pageref*{def:vector}}}\\
+\(F_j\) & Parameter derivatives averaged along the segment from zero to \(c\) & \mbox{\hyperref[sec:proof]{\ref*{sec:proof}}} & \mbox{\hyperref[def:averaged]{p.~\pageref*{def:averaged}}}\\
+\(m\) & Order of the analytic displacement at zero in the squared variable & \mbox{\hyperref[sec:proof]{\ref*{sec:proof}}} & \mbox{\hyperref[def:order]{p.~\pageref*{def:order}}}\\
+\(\rho_i,m_i\) & Prescribed positive section radii and their multiplicities & \mbox{\hyperref[sec:proof]{\ref*{sec:proof}}} & \mbox{\hyperref[def:prescribed]{p.~\pageref*{def:prescribed}}}\\
+\(\mathcal F^{(j)},T^{(j)}\) & Derivatives in the squared variable and original section radius, respectively & \mbox{\hyperref[sec:proof]{\ref*{sec:proof}}} & \mbox{\hyperref[def:jets]{p.~\pageref*{def:jets}}}\\
+\(T^{(m_1)}(\rho_1)\) & Additional derivative at the first prescribed positive radius & \mbox{\hyperref[sec:proof]{\ref*{sec:proof}}} & \mbox{\hyperref[def:positive-jet]{p.~\pageref*{def:positive-jet}}}\\
+\(\mathcal F^{(m)}(0)\) & Additional derivative at zero when no positive radius is prescribed & \mbox{\hyperref[sec:proof]{\ref*{sec:proof}}} & \mbox{\hyperref[def:zero-jet]{p.~\pageref*{def:zero-jet}}}\\
+\(H_j(\sigma;b),K_{2k}(b)\) & Moment functions and kernel coefficients with the parameter displayed & \mbox{\hyperref[sec:range]{\ref*{sec:range}}} & \mbox{\hyperref[def:displayed]{p.~\pageref*{def:displayed}}}\\
+\(p_0,q_0\) & Numerator and denominator of \(C/A\) in lowest terms & \mbox{\hyperref[sec:range]{\ref*{sec:range}}} & \mbox{\hyperref[def:ratio]{p.~\pageref*{def:ratio}}}\\
+\(\theta_j,\vartheta\) & Coefficients of a linear combination and the polynomial they define & \mbox{\hyperref[sec:range]{\ref*{sec:range}}} & \mbox{\hyperref[def:theta]{p.~\pageref*{def:theta}}}\\
+\(V(\sigma;b'),b',\nu\) & Wronskian of \(1,H_0,\ldots,H_d\) at a nearby parameter \(b'\), and the constant in its value at zero & \mbox{\hyperref[sec:range]{\ref*{sec:range}}} & \mbox{\hyperref[def:V]{p.~\pageref*{def:V}}}\\
+\(\sigma_0\) & Upper end of the interval on which the additional zeros are found & \mbox{\hyperref[sec:range]{\ref*{sec:range}}} & \mbox{\hyperref[def:sigma0]{p.~\pageref*{def:sigma0}}}\\
+\(\Sigma,\sigma_i,\Delta,G_0,G_j\) & Simplex of ordered points, its points, the determinant on it and the functions in it & \mbox{\hyperref[sec:range]{\ref*{sec:range}}} & \mbox{\hyperref[def:simplex]{p.~\pageref*{def:simplex}}}\\
+\(y_i,x_-,x_+\) & Fixed points and ends of the interval of the moving point & \mbox{\hyperref[sec:range]{\ref*{sec:range}}} & \mbox{\hyperref[def:fixedpoints]{p.~\pageref*{def:fixedpoints}}}\\
+\(\Phi,w_j,w(c)\) & Combination with an additional sign change and its cofactor coefficients & \mbox{\hyperref[sec:range]{\ref*{sec:range}}} & \mbox{\hyperref[def:cofactor]{p.~\pageref*{def:cofactor}}}\\
+\(\varepsilon,c_\varepsilon\) & Size of the perturbation and the corresponding transverse parameter & \mbox{\hyperref[sec:range]{\ref*{sec:range}}} & \mbox{\hyperref[def:epsilon]{p.~\pageref*{def:epsilon}}}\\
+\(w=(1-\rho^2)^{1/2}\) & Square root of \(1-\rho^2\) in the example at \(b=0\) & \mbox{\hyperref[sec:examples]{\ref*{sec:examples}}} & \mbox{\hyperref[def:w]{p.~\pageref*{def:w}}}\\
+\end{longtable}
+\endgroup
+\end{document}
